@@ -13,7 +13,8 @@ vim.opt.incsearch = true
 
 -- list invisible characters
 vim.opt.list = true
-vim.opt.listchars:append({tab = '|->', trail='~'})
+vim.opt.listchars:append({leadtab = '>->', tab='<->', trail='~', leadmultispace='   >', multispace='   |'})
+
 
 -- vim.opt.clipboard = 'unnamedplus'
 vim.opt.tabstop = 4
