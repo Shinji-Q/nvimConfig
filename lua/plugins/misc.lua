@@ -19,5 +19,10 @@ return {
     config = true
     -- use opts = {} for passing setup options
     -- this is equivalent to setup({}) function
-}
+  },
+  {
+    'SCJangra/table-nvim',
+    ft = 'markdown',
+    opts = {},
+  }
 }
